@@ -1,0 +1,17 @@
+{
+  "name": "anchorzup",
+  "version": "1.0.0",
+  "main": "server.js",
+  "description": "Rule-based text matcher with React UI and SQLite.",
+  "scripts": {
+    "build": "npm install --prefix client && npm run build --prefix client",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
